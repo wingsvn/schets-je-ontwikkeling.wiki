@@ -14,7 +14,7 @@ Mijn uitgangspunten heb ik verspreid over een tijdlijn van semester 1 en semeste
 
  
 
-#ontwerpen
+# ontwerpen
 
 ## divergeren
 
