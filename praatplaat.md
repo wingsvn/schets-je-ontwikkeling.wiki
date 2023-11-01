@@ -6,7 +6,7 @@ Voor deze opdracht was het de bedoeling om een praatplaat te maken over mijn ont
 Hiervoor heb ik informatie verzameld door terug te kijken op de afgelopen periode, mijn kwaliteiten, verbeterpunten en hoe ik de toekomst als frontend student voor me zie. Mijn uitgangspunten hiervan heb ik opgeschreven op post-it notes. 
 
 
-# structureren
+# structureren: mijn kwaliteiten en valkuilen
 
 Daarna heb ik mijn uitgangspunten verspreid over een tijdlijn van semester 1 en semester 2.
 
