@@ -28,7 +28,7 @@ Vervolgens heb ik 3 metaforen bedacht die passen bij hoe ik de afgelopen periode
 
 ![image13](https://github.com/wingsvn/schets-je-ontwikkeling/assets/144009709/12948b1e-086e-4a90-afe9-e908c9f49cd4)
 
-## convergeren
+## convergeren: praatplaat
 
 Ik heb uit de drie metaforen één metafoor gekozen die ik uitwerk tot een praatplaat. Dit is uiteindelijk de puzzel geworden. De eerst sprint kregen we heel veel informatie, wat voor mij best wel overweldigend was. Vanaf de 2e sprint kon ik met een beetje hulp zelf aan de slag.
 
