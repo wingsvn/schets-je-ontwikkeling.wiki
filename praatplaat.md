@@ -24,7 +24,7 @@ Mijn uitgangspunten op de bovenstaande punten heb ik in een tijdlijn gezet.
 Ik heb 3 metaforen bedacht en geschetst over hoe de afgelopen periode zijn verlopen en hoe ik naar de toekomst kijk.
 
 
-## convergeren
+## convergeren: eindproduct
 
 Ik heb vervolgens uit de drie metaforen één metafoor gekozen die ik uitwerk tot een praatplaat.
 
