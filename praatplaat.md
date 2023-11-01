@@ -1,36 +1,36 @@
 
 # intro
 
-Voor deze opdracht is het de bedoeling om een praatplaat te maken over mijn ontwikkeling als frontend student.
+Voor deze opdracht was het de bedoeling om een praatplaat te maken over mijn ontwikkeling als frontend student.
 
-Hiervoor heb ik informatie verzameld door terug te kijken op de afgelopen periode, mijn kwaliteiten, verbeterpunten en hoe ik de toekomst voor me zie. Mijn uitgangspunten hier van heb ik opgeschreven op post-it notes. 
+Hiervoor heb ik informatie verzameld door terug te kijken op de afgelopen periode, mijn kwaliteiten, verbeterpunten en hoe ik de toekomst als frontend student voor me zie. Mijn uitgangspunten hiervan heb ik opgeschreven op post-it notes. 
 
 
 # structureren
 
-Mijn uitgangspunten heb ik verspreid over een tijdlijn van semester 1 en semester 2.
+Daarna heb ik mijn uitgangspunten verspreid over een tijdlijn van semester 1 en semester 2.
 
-![image](https://github.com/wingsvn/schets-je-ontwikkeling/assets/144009709/24e88d2f-b35d-459d-8c1d-fa1d86b3a8e9)
+![IMG_8177](https://github.com/wingsvn/schets-je-ontwikkeling/assets/144009709/69199ae9-e32d-4091-a55a-60ef5c24fa78)
 
  
-
 # ontwerpen
 
 ## divergeren
 
-Vervolgens heb ik 3 metaforen bedacht die passen bij hoe ik de afgelopen periode heb ervaren of hoe ik naar mijn toekomst kijk. Hiervoor heb ik eerst veel gebrainstormd en ben ik gelijk gaan schetsen. Vervolgens heb ik er 3 uitgekozen die het beste passen hoe ik de afgelopen weken heb ervaren.
+Vervolgens heb ik 3 metaforen bedacht die passen bij hoe ik de afgelopen periode heb ervaren of hoe ik naar mijn toekomst kijk.
 
-![image15](https://github.com/wingsvn/schets-je-ontwikkeling/assets/144009709/70e7a331-33c1-4e19-8ded-d995efb0234d)
+![IMG_8178](https://github.com/wingsvn/schets-je-ontwikkeling/assets/144009709/27285f8a-9d98-4d47-b2f1-9e3014c41e17)
 
-![image11](https://github.com/wingsvn/schets-je-ontwikkeling/assets/144009709/3dd8bfe3-2dcd-4fce-8290-a1852198e743)
+![IMG_8179](https://github.com/wingsvn/schets-je-ontwikkeling/assets/144009709/0debaff8-6aa5-41b7-8ee2-a3cb8bfedeba)
 
-![image12](https://github.com/wingsvn/schets-je-ontwikkeling/assets/144009709/0e38b961-178e-485e-8543-7dfcdf082ad0)
+![IMG_8180](https://github.com/wingsvn/schets-je-ontwikkeling/assets/144009709/ce160181-0bc1-44ce-b3b7-210e99cac794)
 
-![image13](https://github.com/wingsvn/schets-je-ontwikkeling/assets/144009709/12948b1e-086e-4a90-afe9-e908c9f49cd4)
 
 ## convergeren: praatplaat
 
-Ik heb uit de drie metaforen één metafoor gekozen die ik uitwerk tot een praatplaat. Dit is uiteindelijk de puzzel geworden. De eerst sprint kregen we heel veel informatie, wat voor mij best wel overweldigend was. Vanaf de 2e sprint kon ik met een beetje hulp zelf aan de slag.
+Ik heb van de drie metaforen één metafoor gekozen die ik uitwerk tot een praatplaat. Dit is uiteindelijk de puzzel geworden. Ik heb weer een soort tijdlijn gemaakt van de afgelopen periode t/m het 2e semester. Hierin heb ik via de puzzel stukjes beschreven hoe de afgelopen sprints zijn gegaan en hoe ik mijn toekomst zie. De eerst sprint kregen we heel veel informatie, wat voor mij best wel overweldigend was. Vanaf de 2e sprint kon ik met een beetje hulp zelf aan de slag. En in de toekomst hoop ik beter te worden in samenwerken, coderen en dat ik balans kan vinden in mijn privé leven en studie.
 
-![image17](https://github.com/wingsvn/schets-je-ontwikkeling/assets/144009709/7e66fcb2-d7ec-438c-8062-b92b35c01aa9)
+![image](https://github.com/wingsvn/schets-je-ontwikkeling/assets/144009709/e5bfb273-7206-46a7-b23f-0d6d22633170)
+
+
 
